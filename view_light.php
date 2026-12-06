@@ -1,5 +1,6 @@
 <?php
 session_start();
+if(!isset($_SESSION['adminiot'])){ header("location:login.php"); exit; }
 include("dbconnect.php");
 extract($_REQUEST);
 $msg="";
